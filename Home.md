@@ -2,7 +2,7 @@
 
   "gateway_conf": {
 
-    "gateway_ID": "B827EBFFFE338823",
+    "gateway_ID": "B827EBFFFE7657C0",
 
     "servers": [
 
